@@ -1,0 +1,1 @@
+alert("envio de mensagem externa html");
